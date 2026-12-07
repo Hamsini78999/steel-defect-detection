@@ -1,1 +1,1 @@
-# steel-defect-detection
+# Steel-Defect-Detection
