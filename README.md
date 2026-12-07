@@ -4,21 +4,29 @@ Automated visual quality inspection for hot-rolled steel sheets. A YOLOv8 model 
 types from the NEU-DET dataset, and every sheet gets a **PASS / REJECT** decision with defect type,
 count and location written to a CSV inspection report.
 
-**Live demo:** <add Streamlit link> 
+**Live demo:** https://steel-defect-hamsini.streamlit.app 
 
 ![predictions](results/demo_screenshot.png)
 
-## Results (held-out test set, 15% of data, never seen in training)
+## Results (held-out test set: 270 images, never seen in training)
 
 | Metric | Value |
 |---|---|
-| mAP@0.5 | **FILL FROM COLAB CELL 5** |
-| mAP@0.5:0.95 | FILL |
-| Precision / Recall | FILL / FILL |
+| mAP@0.5 | **0.745** |
+| mAP@0.5:0.95 | 0.383 |
+| Precision / Recall | 0.637 / 0.723 |
+| Inference speed | ~11 ms per image (Tesla T4) |
 
-Per-class AP@0.5: crazing FILL · inclusion FILL · patches FILL · pitted surface FILL · rolled-in scale FILL · scratches FILL
+| Defect | AP@0.5 |
+|---|---|
+| Scratches | 0.925 |
+| Patches | 0.912 |
+| Pitted surface | 0.825 |
+| Inclusion | 0.800 |
+| Rolled-in scale | 0.618 |
+| Crazing | 0.392 |
 
-![curves](results/results.png)
+Crazing is the hardest class: it is a network of fine, low-contrast cracks spread across the surface and is easily confused with rolled-in scale.
 
 ## How it works
 1. **Data**: NEU-DET, 1,800 grayscale 200×200 images, 300 per class. `prepare_dataset.py` converts the Pascal-VOC XML boxes to YOLO format and does a stratified 70/15/15 split.
