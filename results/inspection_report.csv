@@ -1,0 +1,271 @@
+sheet_id,decision,defect_count,defect_types,locations,max_confidence
+crazing_101.jpg,REJECT,1,crazing x1,"crazing@(15,39,198,107)",0.263
+crazing_11.jpg,PASS,0,none,-,0.0
+crazing_110.jpg,PASS,0,none,-,0.0
+crazing_112.jpg,PASS,0,none,-,0.0
+crazing_113.jpg,REJECT,1,crazing x1,"crazing@(20,147,154,199)",0.269
+crazing_119.jpg,REJECT,1,crazing x1,"crazing@(0,0,63,59)",0.417
+crazing_135.jpg,REJECT,1,crazing x1,"crazing@(54,116,165,189)",0.424
+crazing_139.jpg,REJECT,1,crazing x1,"crazing@(0,0,85,71)",0.469
+crazing_141.jpg,REJECT,2,crazing x2,"crazing@(0,0,59,68); crazing@(70,111,197,178)",0.558
+crazing_143.jpg,PASS,0,none,-,0.0
+crazing_146.jpg,PASS,0,none,-,0.0
+crazing_150.jpg,PASS,0,none,-,0.0
+crazing_156.jpg,REJECT,1,crazing x1,"crazing@(6,30,193,98)",0.287
+crazing_163.jpg,PASS,0,none,-,0.0
+crazing_170.jpg,REJECT,1,crazing x1,"crazing@(43,12,178,96)",0.294
+crazing_172.jpg,PASS,0,none,-,0.0
+crazing_190.jpg,REJECT,2,crazing x2,"crazing@(0,0,95,71); crazing@(38,156,155,200)",0.307
+crazing_199.jpg,REJECT,1,crazing x1,"crazing@(0,84,73,157)",0.351
+crazing_2.jpg,REJECT,1,crazing x1,"crazing@(95,112,199,185)",0.37
+crazing_20.jpg,REJECT,2,patches x1; crazing x1,"patches@(137,29,200,83); crazing@(0,106,82,181)",0.437
+crazing_201.jpg,PASS,0,none,-,0.0
+crazing_206.jpg,PASS,0,none,-,0.0
+crazing_211.jpg,PASS,0,none,-,0.0
+crazing_220.jpg,REJECT,1,crazing x1,"crazing@(1,135,163,200)",0.259
+crazing_225.jpg,PASS,0,none,-,0.0
+crazing_227.jpg,PASS,0,none,-,0.0
+crazing_234.jpg,PASS,0,none,-,0.0
+crazing_259.jpg,REJECT,2,crazing x2,"crazing@(31,1,178,85); crazing@(3,136,157,200)",0.446
+crazing_278.jpg,REJECT,2,crazing x2,"crazing@(138,0,200,104); crazing@(36,115,193,196)",0.267
+crazing_280.jpg,PASS,0,none,-,0.0
+crazing_288.jpg,REJECT,1,crazing x1,"crazing@(20,130,125,199)",0.296
+crazing_291.jpg,REJECT,1,crazing x1,"crazing@(1,0,181,67)",0.317
+crazing_293.jpg,PASS,0,none,-,0.0
+crazing_294.jpg,PASS,0,none,-,0.0
+crazing_39.jpg,PASS,0,none,-,0.0
+crazing_40.jpg,REJECT,1,crazing x1,"crazing@(49,113,198,198)",0.25
+crazing_42.jpg,PASS,0,none,-,0.0
+crazing_49.jpg,REJECT,1,crazing x1,"crazing@(4,55,198,135)",0.275
+crazing_50.jpg,REJECT,1,crazing x1,"crazing@(137,56,200,124)",0.348
+crazing_58.jpg,REJECT,1,crazing x1,"crazing@(140,0,200,52)",0.35
+crazing_59.jpg,PASS,0,none,-,0.0
+crazing_77.jpg,REJECT,1,crazing x1,"crazing@(144,0,200,74)",0.299
+crazing_79.jpg,REJECT,1,crazing x1,"crazing@(0,86,114,156)",0.28
+crazing_90.jpg,PASS,0,none,-,0.0
+crazing_96.jpg,PASS,0,none,-,0.0
+inclusion_102.jpg,REJECT,3,inclusion x3,"inclusion@(21,0,79,200); inclusion@(124,69,150,132); inclusion@(61,0,84,50)",0.825
+inclusion_117.jpg,REJECT,4,inclusion x4,"inclusion@(15,0,61,147); inclusion@(111,25,139,102); inclusion@(51,146,73,192); inclusion@(59,27,93,93)",0.729
+inclusion_121.jpg,REJECT,2,inclusion x2,"inclusion@(110,0,163,200); inclusion@(74,162,95,200)",0.706
+inclusion_125.jpg,REJECT,6,inclusion x6,"inclusion@(102,12,128,78); inclusion@(84,121,120,196); inclusion@(127,42,169,123); inclusion@(55,29,77,78); inclusion@(85,0,103,29); inclusion@(27,60,51,115)",0.738
+inclusion_127.jpg,REJECT,3,inclusion x3,"inclusion@(65,85,113,200); inclusion@(31,39,50,78); inclusion@(98,88,121,127)",0.704
+inclusion_13.jpg,REJECT,7,inclusion x7,"inclusion@(103,123,145,200); inclusion@(58,0,98,200); inclusion@(103,9,149,114); inclusion@(168,39,200,115); inclusion@(158,112,191,194); inclusion@(107,75,131,114); inclusion@(160,29,200,198)",0.791
+inclusion_130.jpg,REJECT,6,inclusion x6,"inclusion@(138,93,158,129); inclusion@(165,44,190,100); inclusion@(156,112,182,178); inclusion@(110,130,130,177); inclusion@(182,159,200,199); inclusion@(169,0,200,92)",0.706
+inclusion_132.jpg,REJECT,1,inclusion x1,"inclusion@(62,0,101,200)",0.75
+inclusion_136.jpg,REJECT,3,inclusion x3,"inclusion@(163,83,182,120); inclusion@(13,105,28,130); inclusion@(162,67,190,120)",0.676
+inclusion_145.jpg,REJECT,3,inclusion x3,"inclusion@(79,45,100,88); inclusion@(46,73,108,200); inclusion@(48,74,76,141)",0.68
+inclusion_154.jpg,REJECT,4,inclusion x4,"inclusion@(86,106,126,200); inclusion@(154,0,200,189); inclusion@(46,100,88,177); inclusion@(93,3,122,63)",0.732
+inclusion_16.jpg,REJECT,2,inclusion x2,"inclusion@(113,0,153,199); inclusion@(157,0,200,127)",0.749
+inclusion_170.jpg,REJECT,1,inclusion x1,"inclusion@(74,0,138,200)",0.762
+inclusion_171.jpg,REJECT,2,inclusion x2,"inclusion@(73,0,129,122); inclusion@(78,134,108,200)",0.761
+inclusion_185.jpg,REJECT,1,inclusion x1,"inclusion@(13,0,87,186)",0.774
+inclusion_187.jpg,REJECT,3,inclusion x3,"inclusion@(20,55,67,199); inclusion@(23,0,53,21); inclusion@(59,170,79,200)",0.759
+inclusion_193.jpg,REJECT,4,inclusion x4,"inclusion@(154,30,194,161); inclusion@(116,16,153,149); inclusion@(142,0,168,35); inclusion@(185,0,200,31)",0.715
+inclusion_2.jpg,REJECT,3,inclusion x3,"inclusion@(104,167,134,200); inclusion@(107,125,125,159); inclusion@(24,100,40,129)",0.804
+inclusion_207.jpg,REJECT,4,inclusion x4,"inclusion@(73,9,105,74); inclusion@(103,6,126,41); inclusion@(122,139,159,200); inclusion@(128,140,153,182)",0.747
+inclusion_209.jpg,REJECT,2,inclusion x2,"inclusion@(31,0,102,200); inclusion@(77,68,102,121)",0.749
+inclusion_212.jpg,REJECT,2,inclusion x2,"inclusion@(42,38,80,162); inclusion@(162,84,188,124)",0.779
+inclusion_219.jpg,REJECT,1,inclusion x1,"inclusion@(104,94,136,179)",0.771
+inclusion_220.jpg,REJECT,1,inclusion x1,"inclusion@(46,1,103,200)",0.802
+inclusion_235.jpg,REJECT,4,inclusion x4,"inclusion@(72,81,139,186); inclusion@(54,13,74,45); inclusion@(63,68,88,112); inclusion@(80,0,117,40)",0.747
+inclusion_237.jpg,REJECT,4,inclusion x4,"inclusion@(129,146,170,200); inclusion@(72,136,89,165); inclusion@(18,69,52,129); inclusion@(18,87,38,129)",0.717
+inclusion_245.jpg,REJECT,3,inclusion x3,"inclusion@(77,82,141,183); inclusion@(57,13,77,44); inclusion@(82,0,120,42)",0.658
+inclusion_250.jpg,REJECT,1,inclusion x1,"inclusion@(88,1,128,200)",0.75
+inclusion_258.jpg,REJECT,2,inclusion x2,"inclusion@(123,0,179,200); inclusion@(21,2,70,183)",0.813
+inclusion_261.jpg,REJECT,3,inclusion x3,"inclusion@(20,0,69,200); inclusion@(141,12,172,102); inclusion@(139,1,186,196)",0.679
+inclusion_268.jpg,REJECT,1,inclusion x1,"inclusion@(130,0,178,200)",0.829
+inclusion_27.jpg,REJECT,12,inclusion x12,"inclusion@(101,0,140,96); inclusion@(52,88,79,169); inclusion@(142,45,176,160); inclusion@(90,126,109,166); inclusion@(0,3,40,120); inclusion@(56,22,84,80); inclusion@(117,178,141,200); inclusion@(148,45,174,111); inclusion@(2,178,29,200); inclusion@(55,170,76,200); inclusion@(1,0,30,39); inclusion@(149,168,170,200)",0.685
+inclusion_270.jpg,REJECT,1,inclusion x1,"inclusion@(18,0,70,200)",0.817
+inclusion_272.jpg,REJECT,3,inclusion x3,"inclusion@(134,0,161,51); inclusion@(23,34,63,183); inclusion@(127,116,160,200)",0.681
+inclusion_278.jpg,REJECT,3,inclusion x3,"inclusion@(129,0,172,200); inclusion@(31,111,53,157); inclusion@(36,49,61,82)",0.822
+inclusion_28.jpg,REJECT,9,inclusion x9,"inclusion@(142,67,169,147); inclusion@(30,1,73,200); inclusion@(89,4,129,98); inclusion@(180,104,199,144); inclusion@(144,150,164,192); inclusion@(94,157,120,200); inclusion@(146,1,174,57); inclusion@(86,107,108,156); inclusion@(82,110,119,200)",0.626
+inclusion_282.jpg,REJECT,1,inclusion x1,"inclusion@(82,2,122,192)",0.69
+inclusion_283.jpg,REJECT,1,inclusion x1,"inclusion@(28,3,68,200)",0.569
+inclusion_285.jpg,REJECT,1,inclusion x1,"inclusion@(56,1,101,200)",0.792
+inclusion_290.jpg,REJECT,1,inclusion x1,"inclusion@(18,0,61,192)",0.802
+inclusion_291.jpg,REJECT,3,inclusion x3,"inclusion@(162,0,200,165); inclusion@(78,8,115,160); inclusion@(0,0,36,190)",0.739
+inclusion_294.jpg,REJECT,2,inclusion x2,"inclusion@(14,105,47,183); inclusion@(16,22,43,81)",0.754
+inclusion_65.jpg,REJECT,3,inclusion x3,"inclusion@(140,14,198,200); inclusion@(27,0,59,83); inclusion@(20,99,54,173)",0.744
+inclusion_69.jpg,REJECT,3,inclusion x3,"inclusion@(137,73,172,147); inclusion@(36,118,58,168); inclusion@(26,25,58,97)",0.751
+inclusion_76.jpg,REJECT,3,inclusion x3,"inclusion@(85,0,141,200); inclusion@(125,115,157,200); inclusion@(157,133,177,163)",0.677
+inclusion_94.jpg,REJECT,5,inclusion x5,"inclusion@(112,116,149,182); inclusion@(72,14,100,89); inclusion@(7,1,40,97); inclusion@(11,112,47,200); inclusion@(138,46,159,93)",0.839
+patches_108.jpg,REJECT,3,patches x3,"patches@(144,123,192,192); patches@(4,0,72,128); patches@(72,0,182,120)",0.829
+patches_127.jpg,REJECT,4,patches x4,"patches@(144,118,189,200); patches@(0,172,53,200); patches@(83,0,196,126); patches@(0,0,92,143)",0.798
+patches_128.jpg,REJECT,5,patches x5,"patches@(0,39,58,192); patches@(145,0,190,67); patches@(146,58,194,113); patches@(152,176,200,200); patches@(0,0,30,17)",0.837
+patches_134.jpg,REJECT,3,patches x3,"patches@(153,116,200,198); patches@(51,27,125,176); patches@(0,162,20,197)",0.847
+patches_136.jpg,REJECT,1,patches x1,"patches@(71,0,138,200)",0.738
+patches_162.jpg,REJECT,2,patches x2,"patches@(18,104,106,200); patches@(171,183,200,200)",0.71
+patches_169.jpg,REJECT,4,patches x4,"patches@(96,29,169,194); patches@(13,5,102,166); patches@(0,0,18,62); patches@(87,174,171,200)",0.618
+patches_17.jpg,REJECT,4,patches x4,"patches@(100,129,185,200); patches@(105,0,190,138); patches@(27,124,78,200); patches@(19,4,72,139)",0.768
+patches_172.jpg,REJECT,6,patches x4; inclusion x2,"patches@(21,31,83,148); patches@(168,67,200,150); inclusion@(161,147,200,200); patches@(13,172,70,200); patches@(108,128,162,164); inclusion@(170,0,199,19)",0.728
+patches_194.jpg,REJECT,4,patches x4,"patches@(78,0,153,200); patches@(0,124,20,200); patches@(142,0,200,90); patches@(0,4,16,124)",0.721
+patches_198.jpg,REJECT,4,patches x3; inclusion x1,"patches@(17,1,110,200); patches@(167,69,200,171); patches@(115,68,155,137); inclusion@(0,22,22,51)",0.736
+patches_205.jpg,REJECT,3,patches x3,"patches@(112,44,199,200); patches@(0,93,89,200); patches@(0,0,71,116)",0.801
+patches_207.jpg,REJECT,3,patches x3,"patches@(56,0,128,91); patches@(48,128,140,200); patches@(0,132,29,200)",0.702
+patches_209.jpg,REJECT,4,patches x3; inclusion x1,"patches@(30,146,137,200); patches@(1,15,93,142); patches@(76,6,199,164); inclusion@(185,48,200,74)",0.74
+patches_212.jpg,REJECT,5,patches x5,"patches@(118,71,167,160); patches@(110,0,182,35); patches@(0,0,42,200); patches@(29,1,119,147); patches@(120,156,176,200)",0.755
+patches_218.jpg,REJECT,4,patches x4,"patches@(97,3,194,200); patches@(0,127,86,200); patches@(0,76,77,145); patches@(0,0,40,69)",0.775
+patches_224.jpg,REJECT,3,patches x3,"patches@(0,0,69,200); patches@(97,48,193,200); patches@(91,0,160,58)",0.791
+patches_225.jpg,REJECT,3,patches x3,"patches@(75,48,149,157); patches@(0,139,48,200); patches@(0,0,18,22)",0.803
+patches_226.jpg,REJECT,3,patches x3,"patches@(120,31,189,101); patches@(29,78,83,168); patches@(0,86,15,130)",0.835
+patches_230.jpg,REJECT,3,patches x2; inclusion x1,"patches@(43,0,156,200); patches@(0,22,31,199); inclusion@(146,38,184,114)",0.739
+patches_244.jpg,REJECT,2,patches x2,"patches@(46,102,128,176); patches@(26,48,77,93)",0.804
+patches_249.jpg,REJECT,1,patches x1,"patches@(63,13,168,184)",0.799
+patches_259.jpg,REJECT,3,patches x3,"patches@(74,9,116,36); patches@(0,119,59,190); patches@(0,42,67,198)",0.653
+patches_266.jpg,REJECT,3,patches x3,"patches@(0,0,40,32); patches@(66,9,180,116); patches@(0,26,63,79)",0.656
+patches_267.jpg,REJECT,4,patches x4,"patches@(22,153,82,192); patches@(1,4,99,127); patches@(129,54,199,200); patches@(139,0,199,59)",0.787
+patches_272.jpg,REJECT,1,patches x1,"patches@(49,28,110,142)",0.823
+patches_281.jpg,REJECT,3,patches x3,"patches@(114,1,183,200); patches@(23,0,64,46); patches@(17,110,54,165)",0.791
+patches_287.jpg,REJECT,2,patches x2,"patches@(71,1,151,200); patches@(170,0,200,22)",0.757
+patches_29.jpg,REJECT,3,patches x3,"patches@(69,103,133,185); patches@(55,0,134,98); patches@(0,0,51,136)",0.861
+patches_3.jpg,REJECT,7,patches x7,"patches@(1,94,55,200); patches@(4,0,52,96); patches@(159,0,200,59); patches@(74,82,130,176); patches@(148,0,200,112); patches@(128,118,179,200); patches@(73,83,179,200)",0.751
+patches_35.jpg,REJECT,3,patches x3,"patches@(46,105,109,200); patches@(46,2,93,62); patches@(141,29,187,78)",0.762
+patches_37.jpg,REJECT,2,patches x1; inclusion x1,"patches@(50,112,116,166); inclusion@(51,78,109,105)",0.751
+patches_58.jpg,REJECT,4,patches x4,"patches@(28,137,75,200); patches@(19,13,65,114); patches@(143,94,185,140); patches@(70,29,110,86)",0.841
+patches_6.jpg,REJECT,3,patches x3,"patches@(12,2,105,200); patches@(83,34,200,171); patches@(129,182,170,200)",0.807
+patches_62.jpg,REJECT,1,patches x1,"patches@(90,50,126,129)",0.72
+patches_70.jpg,REJECT,1,patches x1,"patches@(59,70,155,200)",0.742
+patches_74.jpg,REJECT,4,patches x3; inclusion x1,"patches@(0,112,42,179); patches@(122,1,200,86); patches@(6,182,54,200); inclusion@(140,103,178,126)",0.678
+patches_77.jpg,REJECT,3,patches x3,"patches@(135,155,198,200); patches@(165,75,200,110); patches@(13,0,58,40)",0.79
+patches_8.jpg,REJECT,2,patches x2,"patches@(93,40,168,128); patches@(43,19,77,60)",0.776
+patches_86.jpg,REJECT,1,patches x1,"patches@(38,30,154,158)",0.722
+patches_87.jpg,REJECT,4,patches x4,"patches@(8,2,95,75); patches@(105,28,154,101); patches@(109,136,190,200); patches@(156,34,200,105)",0.847
+patches_89.jpg,REJECT,6,patches x6,"patches@(29,3,76,75); patches@(156,0,200,117); patches@(171,177,200,200); patches@(0,0,18,42); patches@(78,16,160,81); patches@(31,109,127,200)",0.834
+patches_90.jpg,REJECT,3,patches x3,"patches@(132,121,180,199); patches@(19,106,64,160); patches@(59,25,132,200)",0.816
+patches_97.jpg,REJECT,2,patches x2,"patches@(72,50,138,149); patches@(91,148,131,195)",0.838
+patches_98.jpg,REJECT,2,patches x2,"patches@(10,69,120,188); patches@(98,92,175,196)",0.554
+pitted_surface_10.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,1,200,200)",0.789
+pitted_surface_113.jpg,REJECT,2,pitted_surface x2,"pitted_surface@(21,2,152,200); pitted_surface@(157,0,200,200)",0.814
+pitted_surface_123.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(55,0,200,199)",0.848
+pitted_surface_126.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(5,0,200,200)",0.862
+pitted_surface_129.jpg,REJECT,2,pitted_surface x2,"pitted_surface@(26,0,193,200); pitted_surface@(0,0,49,200)",0.708
+pitted_surface_131.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(51,0,198,200)",0.764
+pitted_surface_132.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(19,0,196,200)",0.723
+pitted_surface_133.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(8,0,177,196)",0.399
+pitted_surface_136.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,0,200,200)",0.925
+pitted_surface_138.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(4,0,200,200)",0.924
+pitted_surface_144.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,0,200,200)",0.932
+pitted_surface_153.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(6,1,149,186)",0.703
+pitted_surface_168.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(1,0,200,200)",0.83
+pitted_surface_169.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,0,199,200)",0.953
+pitted_surface_171.jpg,REJECT,3,patches x2; pitted_surface x1,"pitted_surface@(21,0,199,158); patches@(0,48,42,128); patches@(24,132,71,200)",0.766
+pitted_surface_179.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,1,200,200)",0.778
+pitted_surface_195.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(76,60,157,200)",0.288
+pitted_surface_197.jpg,REJECT,4,inclusion x3; patches x1,"inclusion@(31,0,84,200); patches@(177,94,200,118); inclusion@(1,0,34,200); inclusion@(3,134,30,200)",0.55
+pitted_surface_202.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(10,0,200,200)",0.869
+pitted_surface_205.jpg,REJECT,2,patches x1; pitted_surface x1,"patches@(177,128,200,195); pitted_surface@(2,0,195,200)",0.52
+pitted_surface_209.jpg,REJECT,2,pitted_surface x1; patches x1,"pitted_surface@(9,0,199,200); patches@(172,2,200,43)",0.742
+pitted_surface_213.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(3,0,151,199)",0.646
+pitted_surface_220.jpg,REJECT,2,pitted_surface x1; patches x1,"pitted_surface@(28,0,199,200); patches@(51,175,119,200)",0.863
+pitted_surface_229.jpg,REJECT,2,pitted_surface x2,"pitted_surface@(0,9,191,200); pitted_surface@(101,1,200,198)",0.369
+pitted_surface_231.jpg,REJECT,3,pitted_surface x2; patches x1,"pitted_surface@(34,0,162,180); pitted_surface@(147,1,200,200); patches@(0,177,34,200)",0.392
+pitted_surface_233.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(55,0,155,200)",0.535
+pitted_surface_236.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(8,7,198,200)",0.617
+pitted_surface_239.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(5,0,197,200)",0.503
+pitted_surface_24.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,0,200,200)",0.908
+pitted_surface_241.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(24,0,198,200)",0.387
+pitted_surface_252.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(3,0,200,200)",0.874
+pitted_surface_268.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(10,0,199,200)",0.82
+pitted_surface_271.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,0,197,199)",0.677
+pitted_surface_282.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(22,1,198,200)",0.404
+pitted_surface_286.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,0,200,199)",0.826
+pitted_surface_289.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(2,0,200,197)",0.448
+pitted_surface_296.jpg,REJECT,3,pitted_surface x2; patches x1,"pitted_surface@(0,0,109,200); patches@(90,103,139,178); pitted_surface@(105,0,200,199)",0.881
+pitted_surface_58.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(1,0,198,200)",0.667
+pitted_surface_68.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(1,0,200,198)",0.756
+pitted_surface_71.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,11,194,200)",0.648
+pitted_surface_75.jpg,REJECT,3,inclusion x2; pitted_surface x1,"pitted_surface@(79,0,200,200); inclusion@(0,3,26,136); inclusion@(25,0,61,76)",0.806
+pitted_surface_80.jpg,REJECT,2,pitted_surface x2,"pitted_surface@(122,0,200,200); pitted_surface@(0,0,135,200)",0.686
+pitted_surface_87.jpg,REJECT,3,pitted_surface x2; inclusion x1,"pitted_surface@(25,0,198,199); pitted_surface@(0,0,61,199); inclusion@(0,0,57,199)",0.338
+pitted_surface_90.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(0,0,148,200)",0.741
+pitted_surface_92.jpg,REJECT,1,pitted_surface x1,"pitted_surface@(1,0,199,200)",0.779
+rolled-in_scale_102.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(66,70,99,102); rolled-in_scale@(89,0,156,51); rolled-in_scale@(79,117,176,200)",0.4
+rolled-in_scale_109.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(62,60,139,200); rolled-in_scale@(0,90,41,156); rolled-in_scale@(63,130,150,200)",0.542
+rolled-in_scale_121.jpg,REJECT,1,rolled-in_scale x1,"rolled-in_scale@(132,0,200,65)",0.312
+rolled-in_scale_132.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(108,0,183,75); rolled-in_scale@(53,153,102,200); rolled-in_scale@(54,95,106,199)",0.604
+rolled-in_scale_135.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(33,32,101,140); rolled-in_scale@(104,16,168,100); rolled-in_scale@(33,11,83,81)",0.351
+rolled-in_scale_148.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(69,11,122,81); rolled-in_scale@(115,84,163,148); rolled-in_scale@(79,158,119,200)",0.456
+rolled-in_scale_165.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(112,119,188,200); rolled-in_scale@(29,41,113,121)",0.407
+rolled-in_scale_171.jpg,REJECT,1,rolled-in_scale x1,"rolled-in_scale@(33,71,161,200)",0.565
+rolled-in_scale_178.jpg,REJECT,4,rolled-in_scale x4,"rolled-in_scale@(0,56,85,174); rolled-in_scale@(0,0,59,56); rolled-in_scale@(76,1,155,56); rolled-in_scale@(109,140,176,196)",0.627
+rolled-in_scale_18.jpg,REJECT,4,rolled-in_scale x4,"rolled-in_scale@(112,0,185,52); rolled-in_scale@(0,0,53,35); rolled-in_scale@(111,140,163,200); rolled-in_scale@(120,171,163,200)",0.692
+rolled-in_scale_187.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(132,74,200,200); rolled-in_scale@(69,148,127,200)",0.477
+rolled-in_scale_190.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(111,132,184,200); rolled-in_scale@(0,73,47,150); rolled-in_scale@(61,0,154,49)",0.515
+rolled-in_scale_20.jpg,REJECT,5,rolled-in_scale x5,"rolled-in_scale@(24,102,80,181); rolled-in_scale@(125,150,196,200); rolled-in_scale@(104,39,195,199); rolled-in_scale@(24,127,59,182); rolled-in_scale@(99,0,192,129)",0.538
+rolled-in_scale_204.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(12,1,82,91); rolled-in_scale@(105,55,173,190); rolled-in_scale@(14,153,94,200)",0.408
+rolled-in_scale_205.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(54,82,152,200); rolled-in_scale@(125,8,186,67); rolled-in_scale@(52,147,181,200)",0.401
+rolled-in_scale_208.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(22,23,110,109); rolled-in_scale@(122,45,199,132)",0.562
+rolled-in_scale_21.jpg,REJECT,5,rolled-in_scale x5,"rolled-in_scale@(59,101,113,181); rolled-in_scale@(133,0,200,144); rolled-in_scale@(153,149,200,200); rolled-in_scale@(58,128,93,181); rolled-in_scale@(141,0,182,30)",0.532
+rolled-in_scale_214.jpg,REJECT,5,rolled-in_scale x5,"rolled-in_scale@(70,125,126,200); rolled-in_scale@(91,35,121,74); rolled-in_scale@(78,123,118,149); rolled-in_scale@(72,161,121,200); rolled-in_scale@(156,1,200,128)",0.464
+rolled-in_scale_216.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(8,84,70,165); rolled-in_scale@(86,72,156,160)",0.585
+rolled-in_scale_225.jpg,PASS,0,none,-,0.0
+rolled-in_scale_230.jpg,REJECT,1,rolled-in_scale x1,"rolled-in_scale@(1,0,122,122)",0.51
+rolled-in_scale_231.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(107,125,158,191); rolled-in_scale@(0,92,60,199)",0.45
+rolled-in_scale_235.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(29,1,114,71); rolled-in_scale@(29,74,105,161)",0.522
+rolled-in_scale_237.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(89,96,170,183); rolled-in_scale@(88,0,165,66)",0.336
+rolled-in_scale_238.jpg,REJECT,1,rolled-in_scale x1,"rolled-in_scale@(48,12,154,118)",0.412
+rolled-in_scale_248.jpg,PASS,0,none,-,0.0
+rolled-in_scale_255.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(158,0,200,76); rolled-in_scale@(0,15,113,154); rolled-in_scale@(9,158,87,200)",0.538
+rolled-in_scale_268.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(12,148,128,200); rolled-in_scale@(13,83,106,143)",0.558
+rolled-in_scale_280.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(51,14,150,95); rolled-in_scale@(53,106,165,200)",0.482
+rolled-in_scale_288.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(23,152,146,200); rolled-in_scale@(30,7,164,178); rolled-in_scale@(23,108,156,200)",0.368
+rolled-in_scale_291.jpg,REJECT,1,rolled-in_scale x1,"rolled-in_scale@(109,101,200,200)",0.513
+rolled-in_scale_295.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(44,120,165,200); rolled-in_scale@(26,0,101,44)",0.482
+rolled-in_scale_297.jpg,PASS,0,none,-,0.0
+rolled-in_scale_41.jpg,REJECT,4,rolled-in_scale x4,"rolled-in_scale@(126,141,200,200); rolled-in_scale@(119,0,196,35); rolled-in_scale@(127,53,200,200); rolled-in_scale@(108,0,199,92)",0.492
+rolled-in_scale_45.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(120,143,172,200); rolled-in_scale@(120,40,173,137); rolled-in_scale@(118,65,175,200)",0.554
+rolled-in_scale_48.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(123,59,200,200); rolled-in_scale@(21,78,93,128); rolled-in_scale@(124,24,197,147)",0.486
+rolled-in_scale_59.jpg,REJECT,1,rolled-in_scale x1,"rolled-in_scale@(97,72,173,163)",0.341
+rolled-in_scale_6.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(26,11,114,123); rolled-in_scale@(45,92,117,196)",0.464
+rolled-in_scale_65.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(48,0,169,76); rolled-in_scale@(119,0,171,79); rolled-in_scale@(50,88,132,153)",0.445
+rolled-in_scale_79.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(33,109,146,170); rolled-in_scale@(28,11,150,104)",0.419
+rolled-in_scale_87.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(114,0,164,40); rolled-in_scale@(109,80,199,184); rolled-in_scale@(112,0,170,78)",0.419
+rolled-in_scale_93.jpg,REJECT,1,rolled-in_scale x1,"rolled-in_scale@(80,98,161,200)",0.497
+rolled-in_scale_95.jpg,REJECT,2,rolled-in_scale x2,"rolled-in_scale@(49,103,122,162); rolled-in_scale@(66,0,114,38)",0.521
+rolled-in_scale_96.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(61,5,136,62); rolled-in_scale@(58,154,116,200); rolled-in_scale@(45,108,113,200)",0.473
+rolled-in_scale_98.jpg,REJECT,3,rolled-in_scale x3,"rolled-in_scale@(28,160,74,200); rolled-in_scale@(5,12,89,96); rolled-in_scale@(110,1,175,108)",0.628
+scratches_101.jpg,REJECT,1,scratches x1,"scratches@(0,56,200,110)",0.773
+scratches_110.jpg,REJECT,3,inclusion x2; scratches x1,"inclusion@(130,21,158,77); inclusion@(103,16,132,109); scratches@(12,0,67,200)",0.793
+scratches_111.jpg,REJECT,5,inclusion x4; scratches x1,"inclusion@(137,0,166,77); scratches@(46,0,100,200); inclusion@(165,0,192,44); inclusion@(14,1,31,41); inclusion@(0,38,10,107)",0.764
+scratches_122.jpg,REJECT,1,scratches x1,"scratches@(10,0,71,198)",0.739
+scratches_126.jpg,REJECT,4,inclusion x3; scratches x1,"inclusion@(62,4,167,200); inclusion@(170,31,200,200); inclusion@(1,30,59,200); scratches@(25,8,194,74)",0.585
+scratches_13.jpg,REJECT,1,scratches x1,"scratches@(169,111,189,174)",0.42
+scratches_138.jpg,REJECT,2,scratches x1; inclusion x1,"scratches@(139,0,183,200); inclusion@(90,120,107,158)",0.794
+scratches_140.jpg,REJECT,6,inclusion x5; scratches x1,"scratches@(82,0,132,200); inclusion@(174,69,200,163); inclusion@(51,82,67,124); inclusion@(5,87,45,195); inclusion@(0,41,11,109); inclusion@(7,90,34,130)",0.792
+scratches_141.jpg,REJECT,6,inclusion x5; scratches x1,"inclusion@(16,62,51,115); scratches@(127,0,181,200); inclusion@(57,53,90,127); inclusion@(96,10,112,52); inclusion@(22,0,56,51); inclusion@(51,20,78,59)",0.796
+scratches_143.jpg,REJECT,3,scratches x2; inclusion x1,"scratches@(26,0,66,200); scratches@(7,0,35,200); inclusion@(120,148,138,184)",0.735
+scratches_147.jpg,REJECT,3,scratches x2; inclusion x1,"scratches@(76,0,124,200); scratches@(59,0,84,130); inclusion@(0,173,7,200)",0.7
+scratches_149.jpg,REJECT,1,scratches x1,"scratches@(71,0,122,200)",0.686
+scratches_151.jpg,REJECT,2,scratches x2,"scratches@(95,0,128,200); scratches@(14,111,33,200)",0.751
+scratches_155.jpg,REJECT,4,scratches x4,"scratches@(129,0,169,200); scratches@(51,24,77,200); scratches@(24,29,44,124); scratches@(185,0,200,200)",0.734
+scratches_159.jpg,REJECT,3,scratches x3,"scratches@(123,0,164,196); scratches@(169,0,195,139); scratches@(96,80,124,156)",0.663
+scratches_165.jpg,REJECT,2,scratches x2,"scratches@(54,0,101,185); scratches@(107,0,134,200)",0.702
+scratches_170.jpg,REJECT,3,inclusion x2; scratches x1,"scratches@(82,0,112,199); inclusion@(0,1,40,200); inclusion@(148,56,192,200)",0.726
+scratches_182.jpg,REJECT,1,scratches x1,"scratches@(51,0,94,200)",0.778
+scratches_197.jpg,REJECT,3,scratches x3,"scratches@(108,0,133,199); scratches@(25,0,55,200); scratches@(143,17,162,132)",0.711
+scratches_201.jpg,REJECT,1,scratches x1,"scratches@(75,0,100,200)",0.699
+scratches_202.jpg,REJECT,3,scratches x2; inclusion x1,"scratches@(66,125,86,200); scratches@(49,39,69,119); inclusion@(133,0,200,199)",0.653
+scratches_221.jpg,REJECT,6,scratches x6,"scratches@(14,0,48,143); scratches@(144,9,179,196); scratches@(51,0,67,78); scratches@(79,0,116,148); scratches@(94,0,116,70); scratches@(0,0,14,139)",0.682
+scratches_224.jpg,REJECT,4,scratches x4,"scratches@(38,25,62,163); scratches@(128,72,153,200); scratches@(97,57,123,200); scratches@(100,61,119,125)",0.741
+scratches_227.jpg,REJECT,2,scratches x2,"scratches@(68,52,104,200); scratches@(0,0,12,195)",0.695
+scratches_231.jpg,REJECT,3,scratches x3,"scratches@(11,0,51,198); scratches@(175,0,200,197); scratches@(141,1,168,199)",0.701
+scratches_247.jpg,REJECT,1,scratches x1,"scratches@(108,34,140,174)",0.733
+scratches_25.jpg,REJECT,4,scratches x4,"scratches@(119,0,159,200); scratches@(35,1,92,200); scratches@(108,118,135,161); scratches@(106,39,128,72)",0.685
+scratches_26.jpg,REJECT,3,scratches x3,"scratches@(21,0,64,138); scratches@(41,147,61,200); scratches@(17,13,45,56)",0.756
+scratches_260.jpg,REJECT,2,scratches x2,"scratches@(0,13,200,63); scratches@(1,163,200,197)",0.781
+scratches_263.jpg,REJECT,2,scratches x2,"scratches@(0,14,200,61); scratches@(0,65,199,94)",0.776
+scratches_272.jpg,REJECT,2,scratches x2,"scratches@(73,41,200,75); scratches@(23,79,200,121)",0.67
+scratches_285.jpg,REJECT,1,scratches x1,"scratches@(0,43,200,76)",0.706
+scratches_288.jpg,REJECT,1,scratches x1,"scratches@(53,0,97,200)",0.775
+scratches_290.jpg,REJECT,2,scratches x2,"scratches@(3,53,200,87); scratches@(3,22,186,49)",0.611
+scratches_34.jpg,REJECT,1,scratches x1,"scratches@(133,30,165,200)",0.744
+scratches_39.jpg,REJECT,1,scratches x1,"scratches@(10,0,41,200)",0.732
+scratches_44.jpg,REJECT,1,scratches x1,"scratches@(88,2,117,197)",0.411
+scratches_45.jpg,REJECT,1,scratches x1,"scratches@(0,71,200,109)",0.711
+scratches_46.jpg,REJECT,1,scratches x1,"scratches@(0,142,200,178)",0.652
+scratches_52.jpg,REJECT,1,scratches x1,"scratches@(86,0,132,200)",0.718
+scratches_54.jpg,REJECT,1,scratches x1,"scratches@(42,0,77,200)",0.724
+scratches_72.jpg,REJECT,3,scratches x3,"scratches@(14,0,36,200); scratches@(130,1,153,198); scratches@(85,3,105,194)",0.639
+scratches_78.jpg,REJECT,3,scratches x3,"scratches@(95,5,122,200); scratches@(147,26,168,200); scratches@(32,55,52,199)",0.678
+scratches_80.jpg,REJECT,1,scratches x1,"scratches@(135,0,155,200)",0.639
+scratches_82.jpg,REJECT,3,scratches x3,"scratches@(86,0,110,171); scratches@(18,0,43,180); scratches@(136,0,157,191)",0.684
